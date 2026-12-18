@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Bharath 👋<br><br>🎓 B-Tech Information Technology Student (2026)<br>💻 Java Developer | SQL | AI Workflow Automation<br>🤖 Learning AI, Automation, and Backend Development<br>🌱 Always exploring new technologies and building projects
+Hi, I'm Bharath 👋<br><br>🎓 B-Tech Information Technology Student (2026)<br>💻 Java Full Stack Developer | SQL | HTML5 | CSS3 | JavaScript | AI Workflow Automation<br>🤖 Learning AI, Automation, and Backend Development<br>🌱 Always exploring new technologies and building projects
 
 
 ## 🌐 Socials:
